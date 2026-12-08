@@ -1,10 +1,5 @@
-# THE MOON Cinematic Lunar Expedition Visual Experience
-An immersive lunar interface concept featuring a cinematic moon landscape, atmospheric visuals, and interactive on-screen controls. Designed to explore the intersection of space-inspired visuals, UI design, and web-based experiences.
-
-# THE MOON | Cinematic Lunar Expedition
-
 <p align="center">
-  <img src="THE MOON Cinematic Lunar Expedition.jpg" alt="THE MOON - Cinematic Lunar Expedition" width="100%">
+  <img src="THE-MOON-Cinematic-Lunar-Expedition-Visual-Experience.png" alt="THE MOON - Cinematic Lunar Expedition" width="100%">
 </p>
 
 ### THE MOON | Cinematic Lunar Expedition
@@ -16,12 +11,6 @@ THE MOON is a creative web experiment built around the idea of turning a lunar l
 Instead of presenting the Moon as a simple background image, the experience combines cinematic lunar artwork, scientific-inspired information, interface elements, and adjustable visual settings to create the atmosphere of a lunar exploration system.
 
 Through its dark visual environment, orbital-inspired interface, and interactive controls, the project transforms a static lunar scene into a more engaging visual experience.
-
-## Screenshot
-
-<p align="center">
-  <img src="starvixhub-github-io-THE-MOON.png" alt="THE MOON - Cinematic Lunar Expedition" width="100%">
-</p>
 
 ## 🌌 Experience
 
@@ -102,7 +91,8 @@ The project can also be deployed using GitHub Pages.
 
 ## 🌐 Live Demo
 
-* [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a12705-fb4f-751c-9043-d74bf121b391)
+- [🌐 GitHub Pages](https://starvixhub.github.io/THE-MOON-Cinematic-Lunar-Expedition-Visual-Experience/)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a12705-fb4f-751c-9043-d74bf121b391)
 
 ## 📄 License
 
