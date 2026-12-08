@@ -62,7 +62,7 @@ THE-MOON/
 ├── index.html
 ├── LICENSE
 ├── README.md
-└── starvixhub-github-io-THE-MOON.png
+└── THE-MOON-Cinematic-Lunar-Expedition-Visual-Experience.png
 ```
 
 The experience is built inside a single HTML file, with embedded CSS, JavaScript, and lunar background artwork.
@@ -114,25 +114,3 @@ Designed & Developed by **Sina Rezaei**.
 Part of the StarvixHub creative development collection.
 
 © 2026 Sina Rezaei. All rights reserved.
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
-See [`LICENSE`](https://github.com/Starvixhub/ABYSS-Dark/blob/main/LICENSE) for details.
-
----
-
-## Design & Development
-
-**StarvixHub** | **StarvixDev**
-
-Designed & Developed by **Sina Rezaei**.
-
-- 🌐 [StarvixDev](https://starvixdev.github.io/)
-- 🚀 [StarvixHub](https://starvixhub.github.io/)
-
-Part of the StarvixHub creative development collection.
-
-© 2026 Sina Rezaei. All rights reserved.
-
